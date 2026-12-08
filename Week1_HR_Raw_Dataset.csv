@@ -1,0 +1,253 @@
+﻿Employee_ID,Employee_Name,Age,Gender,Department,Job_Role,Monthly_Salary_INR,Joining_Date,Years_of_Experience,Performance_Rating,Training_Hours_Last_Year,Projects_Completed,Overtime_Hours_Monthly,Attrition
+EMP243,Myra Rao,49,Male,IT,Data Analyst,47000,21-09-2020,7,4,0,10,34,No
+EMP116,Kabir Joshi,,Male,Operations,Operations Manager,129000,19-12-2025,2,4,33,8,17,No
+EMP167,Reyansh Sharma,35,Female,Marketing,Digital Marketing Specialist,88000,12-06-2016,,3,56,11,23,No
+EMP203,Dev Iyer,34,,Finance,Finance Manager,37000,02-11-2017,0,4,45,11,23,No
+EMP205,Aisha Shah,,Female,Operations,Operations Manager,129000,15-02-2019,4,4,18,6,27,No
+EMP206,Samar Iyer,21,Female,Marketing,Marketing Manager,117000,14-07-2025,0,0,26,2,36,No
+EMP119,Tara Kulkarni,21,Male,Operations,Operations Manager,,03-05-2021,0,4,38,2,1,No
+EMP097,Rohan Mehta,30,Male,Marketing,Marketing Manager,107000,22-08-2017,8,3,46,5,12,No
+EMP220,Aarav Iyer,40,Female,Operations,Operations Manager,31000,16-01-2016,13,2,36,3,11,No
+EMP073,Reyansh Rao,60,Male,Sales,Sales Manager,93000,12-07-2017,22,3,23,0,36,No
+EMP038,Kabir Deshmukh,48,Male,Operations,Operations Analyst,110000,02-12-2024,4,4,45,7,11,yes
+EMP177,Neel Iyer,42,Male,Sales,Sales Executive,105000,08-04-2023,16,3,4,0,23,Yes
+EMP233,Ishaan Mehta,53,Female,Finance,Financial Analyst,23000,28-05-2025,14,3,7,10,18,No
+EMP118,Sana Shah,52,Female,HR,HR Executive,83000,28-03-2015,15,4,64,2,38,No
+EMP144,Ishaan Kulkarni,26,Female,IT,Data Analyst,127000,06-12-2017,8,4,41,1,10,No
+EMP248,Pooja Sharma,31,Male,IT,Data Analyst,109000,24-04-2017,9,4,47,12,8,Yes
+EMP236,Kiara Kulkarni,-2,Female,Information Technology,Business Development Executive,75000,25-03-2016,22,,23,4,41,No
+EMP216,Aisha Iyer,22,Male,Marketing,Marketing Executive,122000,21-02-2015,4,5,57,3,46,No
+EMP063,Neel Sharma,44,Female,Finance,Finance Manager,85000,not available,25,5,39,8,3,Yes
+EMP002,Aarav Kapoor,55,Female,Marketing,Digital Marketing Specialist,54000,17-07-2017,20,3,30,12,38,No
+EMP083,Karan Kapoor,,Female,Marketing,Marketing Manager,73000,24-06-2022,3,2,44,15,19,No
+EMP242,Kiara Kulkarni,35,Male,Finance,Financial Analyst,48000,12-07-2018,8,3,14,9,16,N
+EMP157,Aarav Singh,26,Female,Operations,Operations Executive,130000,01-11-2015,2,3,46,1,9,Yes
+EMP021,Pooja Mehta,21,Male,Marketing,Marketing Executive,53000,20-07-2016,1,3,2,0,31,Yes
+EMP234,Rohan Khan,48,Male,Finance,Financial Analyst,109000,12-07-2022,21,3,26,10,21,Yes
+EMP232,Kiara Kulkarni,21,Male,Marketing,Marketing Manager,100000,23-06-2017,3,1,66,3,15,No
+EMP162,Ishaan Mishra,34,Female,IT,System Administrator,N/A,11-07-2020,14,3,6,3,20,No
+EMP192,Aarav Rao,44,Female,Marketing,Marketing Manager,144000,28-07-2015,2,3,16,0,34,No
+EMP175,Pooja Deshmukh,59,Female,IT,Software Developer,59000,05-02-2021,4,3,69,5,37,No
+EMP106,Pooja Joshi,,Female,Sales,Business Development Executive,48000,03-04-2024,20,4,52,14,32,No
+EMP014,Diya Khan,40,Female,IT,Data Analyst,103000,16-03-2025,12,4,9,14,46,Yes
+EMP188,Sana Singh,46,Male,Operations,Operations Analyst,106000,07-06-2018,9,3,26,9,37,No
+EMP132,Sana Iyer,30,Male,HR,HR Executive,144000,09-12-2018,0,3,28,2,40,No
+EMP032,Neel Deshmukh,31, MALE ,HR,HR Manager,51000,28-07-2025,6,3,50,1,1,No
+EMP017,Reyansh Mishra,27,Female,Marketing,Digital Marketing Specialist,39000,28-09-2017,7,,1,6,14,Yes
+EMP121,Myra Sharma,42,Male,Sales,Business Development Executive,74000,09-09-2022,10,5,24,7,31,No
+EMP150,Samar Shah,58,Female,Sales,Sales Manager,46000,18-06-2015,16,4,32,2,0,No
+EMP187,Kiara Mehta,47,Male,Finance,Financial Analyst,61000,14-06-2022,4,5,22,15,41,No
+EMP065,Aarav Deshmukh,55,Male,Marketing,Marketing Executive,64000,,3,3,59,0,35,No
+EMP035,Dev Mishra,53,Female,IT,System Administrator,101000,09-10-2019,15,4,55,8,32,No
+EMP088,Ira Rao,39,Male, IT ,Digital Marketing Specialist,107000,,19,1,10,11,36,Yes
+EMP066,Arjun Singh,44,Male,Finance,Financial Analyst,31000,28-11-2023,22,4,150,5,18,No
+EMP208,Ira Mehta,52,Male,Marketing,Digital Marketing Specialist,140000,23-07-2025,9,3,71,1,41,No
+EMP172,Samar Patel,54,Male,Operations,Operations Manager,131000,23-04-2025,13,5,29,0,16,No
+EMP076,Neel Kulkarni,53,Female,Sales,Sales Manager,40000,13-04-2024,17,5,73,10,12,No
+EMP245,Ira Mishra,34,Female,Sales,Business Development Executive,36000,25-10-2023,2,4,71,13,30,No
+EMP231,Nisha Kulkarni,59,Female,Finance,Accountant,72000,17-01-2020,22,2,56,2,28,No
+EMP041,Pooja Joshi,34,Female,Operations,Operations Manager,81000,,8,3,36,11,30,Yes
+EMP239,Myra Kapoor,38,Male,Operations,Operations Analyst,100000,15-09-2020,1,3,73,15,9,yes
+EMP149,Dev Kulkarni,60,Female,Sales,Sales Manager,36000,10-08-2018,7,5,9,14,18,No
+EMP153,Vivaan Rao,57,Female,Operations,Operations Executive,51000,16-08-2024,15,5,27,2,19,No
+EMP147,Aarav Iyer,53,Male,sales,Sales Manager,148000,24-05-2020,9,4,16,4,38,No
+EMP136,Reyansh Mishra,48,Female,IT,Software Developer,141000,17-06-2015,16,3,20,1,23,No
+EMP093,Rohan Iyer,47,Male,HR,HR Executive,124000,28-05-2020,2,3,67,6,43,No
+EMP034,Samar Shah,57,Female,Operations,Operations Manager,,21-06-2023,9,4,24,7,45,No
+EMP164,Neel Patel,55,Male,IT,Data Analyst,36000,06-12-2021,18,5,9,2,0,No
+EMP061,Pooja Deshmukh,36,Female,HR,HR Manager,73000,17-10-2023,4,3,39,3,26,No
+EMP165,Aarav Kapoor,50,Male,Finance,Financial Analyst,78000,03-02-2021,8,4,73,4,44,No
+EMP031,Ananya Kapoor,44,Female,IT,QA Engineer,69000,27-03-2020,21,5,3,1,14,No
+EMP042,Myra Kapoor,49,Female,Sales,Sales Executive,30000,20-01-2015,12,3,73,4,6,No
+EMP027,Aisha Mehta,26,Female,HR,HR Executive,66000,24-06-2024,1,3,9,9,32,No
+EMP194,Sana Joshi,42,Male,finance ,Data Analyst,54000,02-12-2018,1,,24,12,37,No
+EMP046,Tara Kapoor,60,Female,Marketing,Marketing Executive,,02-01-2021,6,3,75,2,21,Yes
+EMP009,Arjun Kapoor,56,Male,HR,Talent Acquisition Specialist,28000,23-10-2020,8,4,47,13,50,No
+EMP137,Kabir Shah,50,Female, IT ,Marketing Executive,83000,01-03-2024,8,4,34,11,43,No
+EMP091,Riya Iyer,30,Male,IT,Data Analyst,28000,05-01-2019,9,4,68,14,46,Yes
+EMP235,Reyansh Nair,32,Male,IT,QA Engineer,98000,02-02-2017,3,4,26,3,19,No
+EMP249,Ira Kapoor,59,Male,Finance,Accountant,60000,05-12-2017,8,4,19,10,8,Yes
+EMP210,Kabir Kulkarni,unknown,Female,Finance,Accountant,49000,03-03-2023,3,3,21,2,22,Yes
+EMP008,Samar Kapoor,30,Female,Marketing,Marketing Manager,35000,20-05-2015,11,4,50,4,38,Yes
+EMP190,Arjun Nair,43,Male,Sales,Sales Executive,38000,16-03-2019,2,4,15,1,33,No
+EMP104,Rohan Khan,60,Female,Finance,Accountant,118000,19-05-2024,7,3,52,15,29,No
+EMP131,Aisha Kulkarni,29,Male,IT,Data Analyst,136000,05-05-2024,8,1,38,2,12,Yes
+EMP059,Kabir Iyer,15,Male,IT,Software Developer,82000,23-09-2020,3,,79,6,26,No
+EMP096,Aisha Nair,51,Female,Operations,Operations Analyst,53000,05-01-2021,12,4,8,10,25,No
+EMP015,Samar Kulkarni,25,Male,Sales,Sales Manager,141000,11-06-2021,6,5,63,3,6,Yes
+EMP215,Kabir Mehta,45,Female,IT,QA Engineer,133000,30-05-2023,16,4,26,6,38,Yes
+EMP003,Rohan Khan,52,Male,Sales,Sales Manager,93000,02-07-2019,8,4,32,1,42,No
+EMP092,Aditya Patel,27,Female,Sales,Sales Executive,,24-12-2025,4,3,36,8,27,No
+EMP171,Riya Joshi,thirty,Non-binary,Operations,Operations Analyst,26000,25-05-2017,1,3,19,3,30,No
+EMP060,Tara Mehta,32,Female,Marketing,Digital Marketing Specialist,34000,09-11-2022,9,3,74,4,27,No
+EMP071,Sana Patel,28,Female,it,Digital Marketing Specialist,48000,12-08-2018,2,4,43,6,24,No
+EMP151,Neel Singh,49,Male,Finance,Financial Analyst,65000,05-06-2019,22,1,,12,4,No
+EMP062,Sana Iyer,42,Female,IT,Data Analyst,143000,24-04-2023,0,5,78,13,22,No
+EMP043,Tara Iyer,35,Female,Sales,Sales Executive,85000,22-03-2021,11,5,79,0,4,No
+EMP135,Diya Joshi,33,Female,Sales,Sales Executive,45000,16-10-2017,14,5,35,5,34,No
+EMP196,Samar Iyer,34,Female,Finance,Financial Analyst,145000,19-06-2021,70,3,40,2,41,No
+EMP084,Tara Iyer,,Female,IT,Data Analyst,65000,21-04-2020,4,3,19,12,38,No
+EMP037,Samar Khan,55,Female,Operations,Operations Executive,52000,20-09-2019,13,4,15,1,9,No
+EMP152,Diya Iyer,52,Female,Marketing,Digital Marketing Specialist,90000,03-06-2015,2,5,74,6,33,No
+EMP028,Reyansh Khan,52,Male,Operations,Operations Manager,133000,12-10-2017,17,4,8,5,44,No
+EMP090,Ishaan Deshmukh,24,Male,Operations,Operations Manager,148000,13-02-2018,4,3,6,5,14,Y
+EMP122,Kiara Joshi,54,Female,HR,HR Manager,41000,21-03-2020,20,3,66,9,18,Yes
+EMP199,Nisha Khan,33,Female,IT,System Administrator,27000,08-07-2018,14,4,38,3,6,No
+EMP227,Ira Deshmukh,23,Female,sales,Business Development Executive,66000,12-12-2020,0,4,11,15,29,No
+EMP024,Rohan Kapoor,60,Female,Finance,Accountant,121000,13-05-2017,6,2,14,10,25,Yes
+EMP007,Rohan Shah,25,Male,finance ,Financial Analyst,53000,17-03-2018,6,3,59,5,20,No
+EMP120,Neel Deshmukh,29,Female,Marketing,Marketing Executive,134000,29-08-2020,1,,21,7,12,No
+EMP079,Samar Rao,54,Male,HR,HR Executive,148000,22-03-2025,11,4,63,11,2,No
+EMP145,Reyansh Nair,27,Male,Finance,Accountant,69000,03-02-2019,5,2,24,2,28,No
+EMP025,Aditya Mishra,21,Male,Marketing,Marketing Manager,96000,17-01-2023,3,5,45,14,48,No
+EMP001,Samar Mehta,27,Female,HR,HR Executive,28000,08-08-2016,2,2,75,10,41,No
+EMP193,Rohan Iyer,54,Female,Marketing,Marketing Manager,100000,15-07-2017,11,4,33,9,40,No
+EMP143,Riya Kapoor,47,Female,Sales,Business Development Executive,71000,07-09-2021,18,4,43,12,25,Yes
+EMP159,Arjun Nair,43,Male,Operations,Operations Executive,108000,20-10-2022,11,3,68,5,13,No
+EMP039,Sana Mehta,,Female,Sales,Sales Manager,107000,03-12-2022,17,3,22,4,20,No
+EMP139,Riya Singh,58,Female,Marketing,Marketing Manager,51000,13-06-2016,1,5,13,2,47,No
+EMP176,Ira Nair,46,F,Sales,Business Development Executive,94000,05-12-2017,1,3,39,7,27,No
+EMP146,Aisha Patel,32,Male,Sales,Business Development Executive,140000,06-05-2024,10,3,74,0,44,No
+EMP019,Vivaan Sharma,48,Male,HR,Talent Acquisition Specialist,106000,27-05-2017,22,4,44,3,26,Yes
+EMP218,Aisha Mishra,25,Male,Finance,Financial Analyst,105000,20-09-2025,5,4,1,9,42,No
+EMP212,Kabir Deshmukh,44,Male,Operations,Operations Manager,131000,30-10-2015,-1,3,46,3,3,No
+EMP241,Rohan Sharma,21,F,Information Technology,HR Manager,42000,23-07-2015,1,3,70,6,1,No
+EMP130,Karan Sharma,56,Female,IT,Data Analyst,46000,30-08-2025,2,3,73,13,0,No
+EMP069,Aarav Rao,30,Female,Marketing,Marketing Manager,120000,not available,9,4,64,8,3,No
+EMP247,Meera Kulkarni,38,,finance ,HR Executive,53000,30-09-2016,12,3,25,6,50,No
+EMP095,Tara Khan,27,Female,Operations,Operations Manager,86000,30-12-2023,5,4,34,13,11,No
+EMP084,Tara Iyer,,Female,IT,Data Analyst,65000,21-04-2020,4,3,19,12,38,No
+EMP112,Tara Deshmukh,43,Female,IT,Data Analyst,83000,19-10-2024,21,4,75,12,20,No
+EMP179,Ananya Deshmukh,60,Male,Marketing,Marketing Manager,124000,24-02-2025,23,3,62,7,42,Yes
+EMP110,Kabir Nair,56,Male,IT,Data Analyst,38000,07-09-2015,5,4,19,12,8,No
+EMP057,Samar Khan,53,Female,Sales,Sales Manager,0,02-09-2024,1,3,78,14,46,No
+EMP181,Pooja Deshmukh,41,Male,Finance,Finance Manager,141000,26-10-2018,22,4,31,15,48,No
+EMP055,Kabir Nair,53,Female,HR,HR Manager,44000,02-03-2017,14,3,54,2,31,Yes
+EMP133,Aditya Rao,56,Male,Marketing,Digital Marketing Specialist,81000,07-01-2025,12,3,8,9,45,No
+EMP222,Karan Joshi,N/A,Female,IT,Software Developer,96000,22-01-2023,2,2,75,11,12,No
+EMP219,Nisha Patel,55,Female,HR,Talent Acquisition Specialist,138000,04-04-2015,16,3,80,1,12,No
+EMP230,Diya Iyer,29,Male,HR,HR Executive,126000,12-08-2015,7,excellent,14,0,46,No
+EMP044,Nisha Shah,59,Female,Finance,Financial Analyst,118000,18-07-2017,6,3,71,10,11,No
+EMP006,Diya Singh,60,Female,Sales,Sales Manager,,31-12-2015,4,4,42,2,9,No
+EMP186,Ira Mishra,39,Male,HR,HR Executive,107000,03-12-2015,3,5,32,5,13,No
+EMP018,Riya Joshi,41,Male,HR,Talent Acquisition Specialist,91000,16-03-2015,14,4,69,11,48,No
+EMP200,Ira Mishra,41,Male,Marketing,Digital Marketing Specialist,35000,not available,22,3,12,8,50,No
+EMP081,Aarav Kapoor,57,Male,IT,QA Engineer,100000,07-10-2021,,3,18,0,2,No
+EMP052,Karan Kulkarni,55,Male,Marketing,Digital Marketing Specialist,124000,,-1,5,63,8,27,No
+EMP080,Kiara Shah,24,Male,Finance,Accountant,87000,05-08-2018,3,4,50,5,16,No
+EMP142,Riya Rao,48,Male,Sales,Sales Manager,,06-04-2024,21,3,47,7,21,No
+EMP156,Aarav Patel,48,Female,Sales,Sales Executive,28000,21-01-2025,11,3,20,8,22,No
+EMP030,Samar Rao,55,Female,IT,Software Developer,117000,07-08-2024,12,5,12,13,12,No
+EMP100,Pooja Deshmukh,28,Male,Finance,Accountant,65000,,4,3,33,10,31,Yes
+EMP074,Reyansh Shah,53,Female,Marketing,Marketing Executive,97000,15-08-2023,4,4,20,10,36,No
+EMP141,Nisha Nair,39,Male,Marketing,Marketing Manager,39000,15-05-2023,16,2,46,1,47,No
+EMP085,Ishaan Sharma,34,,Marketing,Marketing Executive,111000,25-11-2015,9,4,60,4,18,Yes
+EMP048,Karan Shah,24,Male,Marketing,Marketing Manager,56000,05-01-2019,3,3,11,11,26,No
+EMP026,Myra Kulkarni,56,Male,Finance,Finance Manager,69000,07-11-2018,19,5,37,7,18,No
+EMP166,Meera Nair,55,Male,Sales,Sales Manager,70000,13-06-2025,0,3,4,10,4,No
+EMP078,Aisha Mehta,25,Male,Finance,Accountant,34000,29-10-2020,2,5,38,8,20,No
+EMP004,Meera Patel,60,Female,IT,QA Engineer,53000,08-06-2021,3,4,1,12,43,No
+EMP207,Samar Shah,32,Female,,Sales Executive,33000,01-05-2015,0,3,44,3,17,No
+EMP128,Nisha Deshmukh,29,Female,Operations,Operations Manager,106000,23-04-2023,0,3,17,10,31,No
+EMP126,Nisha Patel,26,Female,Marketing,Digital Marketing Specialist,149000,30-11-2022,5,2,45,9,19,No
+EMP225,Rohan Iyer,52,Male,Sales,Business Development Executive,129000,02-03-2020,17,5,8,2,41,No
+EMP226,Vivaan Sharma,43,Male,Sales,Business Development Executive,50000,13-04-2019,14,4,10,8,45,No
+EMP047,Diya Mehta,33,Male,Marketing,Marketing Manager,40000,23-05-2015,6,2,62,5,42,No
+EMP201,Karan Joshi,51,Female,HR,Talent Acquisition Specialist,34000,05-07-2020,10,3,68,4,31,No
+EMP029,Kiara Shah,39,Male,Operations,Operations Analyst,148000,08-06-2018,4,4,67,10,16,No
+EMP182,Aisha Deshmukh,88,Female,IT,QA Engineer,61000,09-03-2020,24,3,1,6,32,Yes
+EMP228,Diya Mishra,40,Male,Sales,Business Development Executive,77000,17-01-2017,1,3,34,12,1,Yes
+EMP148,Ira Patel,53,Male,HR,Talent Acquisition Specialist,56000,23-12-2018,11,4,79,0,23,No
+EMP158,Kiara Khan,40,Male,Sales,Sales Executive,55000,15-09-2017,7,3,31,11,38,No
+EMP077,Aarav Singh,47,Male,IT,QA Engineer,149000,12-01-2020,21,4,34,2,10,No
+EMP068,Pooja Mehta,54,Female,Sales,Business Development Executive,23000,06-03-2020,6,3,2,13,22,No
+EMP113,Vivaan Deshmukh,31,Female,Sales,Business Development Executive,89000,21-02-2019,12,5,58,10,42,Yes
+EMP238,Ishaan Kapoor,40,Male,Sales,Sales Manager,26000,22-02-2023,4,3,64,10,7,No
+EMP250,Arjun Rao,37,Female,HR,Talent Acquisition Specialist,66000,04-04-2024,18,3,55,15,32,NO 
+EMP103,Aarav Kulkarni,33,Male,IT,QA Engineer,135000,21-10-2023,13,4,16,7,33,No
+EMP240,Pooja Khan,34,Male,HR,HR Executive,137000,24-01-2023,16,4,47,0,9,Yes
+EMP155,Tara Singh,46,Female,HR,HR Executive,72000,17-06-2016,19,4,0,2,10,No
+EMP173,Arjun Khan,42,Male,IT,QA Engineer,105000,08-11-2015,12,4,74,13,35,No
+EMP108,Arjun Patel,55,Male,Sales,Sales Manager,127000,01-07-2019,19,3,43,15,43,No
+EMP117,Ishaan Mehta,56,Female,Finance,Accountant,43000,17-12-2016,4,3,36,7,48,Yes
+EMP198,Meera Mishra,56,Male,HR,HR Manager,150000,12-02-2020,3,5,33,3,34,No
+EMP127,Aarav Mishra,55,Female,Sales,Business Development Executive,26000,08-06-2024,12,N/A,77,8,17,No
+EMP214,Rohan Joshi,25,Female,IT,QA Engineer,68000,23-04-2018,5,2,49,13,34,No
+EMP229,Myra Mehta,55,Male,Finance,Financial Analyst,93000,08-07-2025,22,3,2,6,35,No
+EMP123,Arjun Rao,32,Female,Marketing,Marketing Executive,101000,04-09-2018,8,4,77,4,0,Yes
+EMP049,Tara Joshi,32,Female,Finance,Financial Analyst,26000,29-08-2018,6,3,17,7,39,No
+EMP089,Meera Khan,60,Male,HR,HR Manager,57000,29-04-2022,10,5,1,4,4,No
+EMP170,Aarav Mishra,33,Male,Marketing,Digital Marketing Specialist,134000,06-03-2020,8,4,,13,49,No
+EMP140,Arjun Singh,48,Female,Sales,Business Development Executive,31000,25-03-2017,18,3,9,9,16,No
+EMP224,Ira Mishra,26,Female,IT,System Administrator,140000,17-04-2025,1,5,36,2,27,Yes
+EMP022,Neel Deshmukh,34,Male,Operations,Operations Manager,32000,07-06-2015,15,4,58,5,41,No
+EMP045,Aisha Iyer,46,Female,HR,HR Executive,N/A,10-05-2022,9,4,41,2,19,No
+EMP107,Tara Mishra,33,Female,Marketing,Marketing Manager,81000,27-09-2025,1,2,7,13,21,No
+EMP237,Neel Joshi,28,Male,IT,Software Developer,35000,03-01-2017,10,2,999,0,13,No
+EMP064,Ishaan Singh,47,Male,Finance,Accountant,66000,17-10-2020,5,3,48,1,21,Yes
+EMP033,Aarav Nair,45,Female,Sales,Business Development Executive,131000,08-01-2017,22,4,0,6,37,Yes
+EMP244,Samar Kapoor,35,,Sales,Sales Executive,,17-01-2025,7,5,48,7,22,No
+EMP125,Meera Kulkarni,24,Female,,Accountant,57000,23-04-2016,6,4,16,12,45,Yes
+EMP115,Rohan Kulkarni,44,Male,,Operations Executive,120000,14-07-2016,22,4,10,2,17,No
+EMP217,Karan Joshi,27,Female,Finance,Accountant,34000,26-04-2020,4,4,20,2,41,No
+EMP129,Meera Nair,60,Female,Marketing,Marketing Executive,41000,22-02-2018,18,3,33,14,48,No
+EMP213,Karan Mehta,51,Male,HR,Talent Acquisition Specialist,24000,08-02-2019,,3,58,8,30,No
+EMP191,Meera Kulkarni,50,Female,Marketing,Digital Marketing Specialist,N/A,07-05-2019,11,4,,4,11,No
+EMP124,Sana Shah,36,Female,finance ,Sales Executive,150000,08-03-2015,10,5,50,2,22,No
+EMP101,Kiara Sharma,41,Female,Finance,Finance Manager,39000,22-03-2019,2,1,61,8,50,No
+EMP012,Ishaan Khan,36,Male,Sales,Sales Manager,57000,27-11-2021,0,N/A,52,11,15,No
+EMP138,Ananya Singh,36,Female,Finance,Accountant,92000,13-12-2017,5,5,10,12,49,No
+EMP184,Ananya Iyer,40,Male,Operations,Operations Analyst,134000,14-08-2021,9,4,46,0,15,Yes
+EMP180,Aditya Joshi,N/A,Female,HR,HR Executive,92000,01-12-2023,22,5,58,12,19,No
+EMP154,Kabir Kulkarni,32,Male,Marketing,Marketing Executive,96000,11-06-2021,10,4,53,12,15,No
+EMP211,Nisha Kulkarni,56,Male,Sales,Sales Executive,39000,04-08-2015,5,5,1,10,42,Yes
+EMP018,Riya Joshi,41,Male,HR,Talent Acquisition Specialist,91000,16-03-2015,14,4,69,11,48,No
+EMP174,Riya Mehta,34,Female,IT,Data Analyst,121000,23-05-2015,5,4,15,0,39,No
+EMP178,Ira Deshmukh,56,Male,HR,HR Manager,139000,09-01-2017,7,4,,0,28,No
+EMP013,Arjun Sharma,27,Male,HR,Talent Acquisition Specialist,90000,02-12-2024,8,4,40,10,44,No
+EMP183,Kabir Khan,21,female,HR,Talent Acquisition Specialist,141000,14-10-2023,0,4,5,7,20,Yes
+EMP197,Dev Patel,21,Male,Marketing,Marketing Executive,24000,08-12-2017,2,2,27,2,50,No
+EMP050,Kiara Joshi,44,,Finance,Finance Manager,51000,06-10-2018,12,4,69,5,6,No
+EMP161,Samar Patel,55,Female,Marketing,Marketing Manager,132000,10-07-2016,18,3,67,11,1,NO 
+EMP070,Aisha Nair,44,Non-binary,Finance,Accountant,28000,18-12-2018,5,4,0,1,31,No
+EMP223,Neel Rao,45,Female,Sales,Sales Manager,,11-03-2022,5,4,23,5,8,No
+EMP189,Vivaan Sharma,43,Female,Sales,Business Development Executive,117000,21-08-2016,18,,33,13,24,No
+EMP105,Arjun Patel,32,Male,IT,System Administrator,103000,12-11-2023,1,3,80,10,46,No
+EMP056,Ishaan Mehta,30,Male,HR,Talent Acquisition Specialist,63000,10-09-2022,0,5,55,7,29,No
+EMP058,Riya Iyer,45,Male,Marketing,Digital Marketing Specialist,92000,09-05-2017,24,4,41,4,16,Yes
+EMP036,Rohan Kulkarni,35,Female,Finance,Finance Manager,37000,02-04-2025,3,4,46,6,13,No
+EMP054,Sana Kapoor,58,Male,Marketing,Marketing Manager,86000,26-07-2020,1,4,25,10,13,Yes
+EMP195,Neel Shah,23,Female,HR,HR Manager,130000,17-11-2017,4,3,77,4,14,No
+EMP114,Ananya Rao,30,Female,Finance,Accountant,unknown,20-01-2018,9,5,71,13,24,No
+EMP082,Ananya Khan,29,Female,Sales,Sales Executive,130000,27-04-2022,2,5,63,4,40,No
+EMP221,Pooja Deshmukh,44,F,Sales,Sales Executive,99000,26-01-2021,16,4,75,4,18,No
+EMP102,Kiara Nair,49,Female,Sales,Sales Manager,56000,28-03-2017,20,4,59,14,26,No
+EMP086,Pooja Kapoor,44,Male,Marketing,Marketing Manager,119000,22-07-2020,19,3,38,12,3,No
+EMP005,Meera Khan,46,Female,Operations,Operations Manager,149000,16-09-2015,21,4,23,0,20,No
+EMP202,Kabir Khan,55,Non-binary,IT,Data Analyst,68000,23-09-2015,4,3,0,13,7,No
+EMP204,Riya Singh,21,Female,Finance,Accountant,139000,08-09-2016,2,4,43,14,2,No
+EMP010,Karan Sharma,45,Male,HR,HR Executive,0,17-08-2021,14,3,,3,15,No
+EMP072,Vivaan Kulkarni,21,Female,Finance,Finance Manager,0,05-02-2025,1,3,64,7,15,Yes
+EMP040,Aisha Patel,53,Male,HR,HR Executive,136000,23-09-2023,18,3,58,7,30,No
+EMP209,Dev Khan,53,Female,finance ,Business Development Executive,33000,18-05-2017,12,3,57,9,19,No
+EMP016,Kiara Shah,,Male,Finance,Finance Manager,57000,16-01-2019,2,3,6,13,41,No
+EMP168,Aarav Iyer,47,Male,Marketing,Marketing Manager,99000,17-11-2015,13,2,46,6,36,No
+EMP109,Aarav Nair,33,Female,IT,QA Engineer,24000,01-04-2021,3,3,5,8,24,No
+EMP051,Ishaan Rao,24,F,Finance,Financial Analyst,42000,19-12-2019,,3,36,4,24,No
+EMP087,Meera Rao,30,Male,Marketing,Digital Marketing Specialist,25000,04-02-2020,11,4,38,11,11,No
+EMP011,Reyansh Iyer,54,Male,Marketing,Marketing Manager,124000,13-04-2020,8,4,20,12,40,Yes
+EMP098,Myra Patel,48,Female,Operations,Operations Analyst,59000,10-09-2020,23,4,76,5,0,No
+EMP134,Aarav Iyer,45,Female,Finance,Accountant,80000,26-04-2018,3,3,1,6,21,Yes
+EMP163,Vivaan Mishra,49,Female,Operations,Operations Manager,149000,12-02-2024,4,4,17,0,30,No
+EMP023,Dev Singh,54,Female,Marketing,Digital Marketing Specialist,41000,10-10-2024,1,3,77,2,12,No
+EMP185,Neel Kapoor,47,Male,HR,HR Executive,70000,15-07-2021,13,4,12,11,34,No
+EMP067,Neel Kapoor,54,Female,IT,Software Developer,139000,21-10-2019,12,4,33,5,21,No
+EMP160,Dev Deshmukh,29,Male,,Business Development Executive,,26-11-2021,5,4,46,12,11,No
+EMP075,Aarav Kapoor,25,Male,Finance,Finance Manager,101000,28-04-2020,3,5,55,8,35,No
+EMP053,Rohan Mishra,32,Male,Operations,Operations Executive,78000,16-07-2022,4,4,34,9,22,No
+EMP020,Diya Shah,27,Male,IT,System Administrator,102000,14-06-2015,3,4,150,2,11,Yes
+EMP169,Tara Deshmukh,56,Female,Operations,Operations Analyst,74000,15-09-2017,24,3,8,9,4,No
+EMP099,Diya Mehta,53,Female,Operations,Operations Analyst,147000,29-03-2021,4,5,15,7,39,No
+EMP246,Pooja Patel,59,Female,Operations,Operations Analyst,40000,31-13-2022,24,5,70,15,11,No
+EMP111,Pooja Mehta,29,Male,IT,Software Developer,24000,09-12-2019,0,3,16,15,21,No
+EMP094,Riya Rao,36,Female,Operations,Operations Analyst,78000,01-10-2019,14,5,62,2,8,No
